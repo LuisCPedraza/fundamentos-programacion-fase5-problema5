@@ -32,6 +32,7 @@ python problema5_horas.py
 ## Contenido del repositorio
 
 - `problema5_horas.py`: solución del problema en Python.
+- `docs/tabla_requerimientos.md`: requerimientos y algoritmo propuesto.
 - `README.md`: descripción del problema y sus reglas.
 
 ## Referencia
