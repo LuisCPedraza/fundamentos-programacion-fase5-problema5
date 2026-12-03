@@ -29,9 +29,18 @@ Desde la carpeta del proyecto, ejecútalo con Python 3:
 python problema5_horas.py
 ```
 
+## Pruebas
+
+Ejecuta las pruebas automatizadas con:
+
+```bash
+python -m unittest -v
+```
+
 ## Contenido del repositorio
 
 - `problema5_horas.py`: solución del problema en Python.
+- `test_problema5_horas.py`: pruebas de cálculo, clasificación y reporte.
 - `docs/tabla_requerimientos.md`: requerimientos y algoritmo propuesto.
 - `README.md`: descripción del problema y sus reglas.
 
