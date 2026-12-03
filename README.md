@@ -23,7 +23,7 @@ El programa debe mostrar, para cada recurso, su nombre, el total de horas semana
 
 ## Ejecución
 
-Cuando el archivo de la solución esté disponible en el repositorio, ejecútalo desde esta carpeta con Python 3:
+Desde la carpeta del proyecto, ejecútalo con Python 3:
 
 ```bash
 python problema5_horas.py
